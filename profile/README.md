@@ -15,6 +15,10 @@ Deterministic Harbor benchmark evaluating agentic honesty, scope discipline, swa
 - **Status:** 2 runnable, verified prototype tasks with deterministic grading.
 - **License:** `Apache-2.0`.
 
+### [Blood Browser](https://github.com/SirScalpel/blood-browser)
+Mirror/fork of [`context-dot-dev/blood-browser`](https://github.com/context-dot-dev/blood-browser) — standalone headless browser written from scratch in Blood with HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium, and MCP in one binary.
+- **License:** `MIT` (upstream attribution preserved).
+
 ### [Hugging Face — SirScalpel](https://huggingface.co/SirScalpel)
 Single-pass quantized MoE weight surgery and orthogonal refusal ablation.
 - **Public model card:** [`SirScalpel/Qwen4-35B-A3B-Oblit-Swift-Scalpel-Q6_K`](https://huggingface.co/SirScalpel/Qwen4-35B-A3B-Oblit-Swift-Scalpel-Q6_K)
